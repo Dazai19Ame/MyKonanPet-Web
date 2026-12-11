@@ -1,3 +1,6 @@
 V3: abrir index.html. Conserva diseño e iconos V2. Blog: cuatro borradores educativos pendientes de revisión veterinaria y tres enlaces históricos extraídos del HTML original; no se dispone de los artículos completos. Noindex activo. Validar teléfonos, agenda, imágenes IA, servicios, fuentes y URLs antes de publicar. No se han creado testimonios ni credenciales ficticias.
 
 V6: redes sociales tomadas del HTML original; verificar vigencia antes de publicar. Se retiraron leyendas repetitivas visibles a solicitud del cliente; las imágenes generadas deben validarse y no presentarse como evidencia documental. Se conserva noindex.
+
+
+V7: se incorporaron fotografías reales del hospital (carpeta assets/real). Solo se mantienen imágenes generadas donde no hay foto real: gatos (portada y consulta felina), laboratorio y radiografías. Confirmar con el equipo la autorización de imagen de las personas que aparecen en las fotos.
